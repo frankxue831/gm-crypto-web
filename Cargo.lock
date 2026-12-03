@@ -82,8 +82,8 @@ dependencies = [
 
 [[package]]
 name = "gmcrypto-core"
-version = "1.17.0"
-source = "git+https://github.com/frankxue831/gm-crypto-rs?rev=41d54a505071de7103f7ac1c55aa9903479a80cb#41d54a505071de7103f7ac1c55aa9903479a80cb"
+version = "1.21.0"
+source = "git+https://github.com/frankxue831/gm-crypto-rs?rev=83e56dde7557448857acab312b93f223f7cf48cf#83e56dde7557448857acab312b93f223f7cf48cf"
 dependencies = [
  "crypto-bigint",
  "rand_core",
