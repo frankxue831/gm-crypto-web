@@ -8,7 +8,7 @@ edition = "2021"
 [lib]
 crate-type = ["cdylib", "rlib"]
 [dependencies]
-gmcrypto-core = { git = "https://github.com/frankxue831/gm-crypto-rs", rev = "41d54a505071de7103f7ac1c55aa9903479a80cb" }
+gmcrypto-core = { git = "https://github.com/frankxue831/gm-crypto-rs", rev = "83e56dde7557448857acab312b93f223f7cf48cf" }
 wasm-bindgen = "0.2"
 getrandom = { version = "0.4", features = ["wasm_js", "sys_rng"] }
 rand_core = "0.10"
